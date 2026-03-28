@@ -1,0 +1,11 @@
+import pandas as pd
+
+data = pd.read_csv("dataset.csv")
+
+print(data.head())
+
+print("Highest value column:")
+print(data.max())
+
+print("\nMissing values:")
+print(data.isnull().sum())

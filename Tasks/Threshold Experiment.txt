@@ -1,0 +1,34 @@
+from sklearn.datasets import load_breast_cancer
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import accuracy_score, precision_score, recall_score
+
+# Load dataset
+data = load_breast_cancer()
+X = data.data
+y = data.target
+
+# Train model
+model = LogisticRegression(max_iter=5000)
+model.fit(X, y)
+
+# Probabilities
+probs = model.predict_proba(X)[:, 1]
+
+thresholds = [0.3, 0.5, 0.7]
+
+print("Threshold | Accuracy | Precision | Recall")
+print("------------------------------------------")
+
+for t in thresholds:
+    preds = (probs >= t).astype(int)
+
+    acc = accuracy_score(y, preds)
+    prec = precision_score(y, preds)
+    rec = recall_score(y, preds)
+
+    print(f"{t}       | {acc:.2f}     | {prec:.2f}      | {rec:.2f}")
+
+👉 Answer for viva:
+
+> Best threshold for cancer detection = 0.3
+👉 Because high recall is important (don’t miss patients)

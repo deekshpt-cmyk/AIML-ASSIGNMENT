@@ -1,0 +1,12 @@
+weather = "Sunny"
+humidity = "High"
+
+if weather == "Sunny":
+    if humidity == "High":
+        print("Do not play outside")
+    else:
+        print("Play outside")
+elif weather == "Cloudy":
+    print("Play outside")
+else:
+    print("Do not play outside")

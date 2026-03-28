@@ -1,0 +1,30 @@
+import string
+from nltk.corpus import stopwords
+from nltk.stem import PorterStemmer
+from nltk.tokenize import word_tokenize
+import nltk
+
+# Download once (comment after first run)
+nltk.download('punkt')
+nltk.download('stopwords')
+
+text = "I am learning NLP and it is very exciting!!!"
+
+# Lowercase
+text = text.lower()
+
+# Remove punctuation
+text = text.translate(str.maketrans('', '', string.punctuation))
+
+# Tokenization
+tokens = word_tokenize(text)
+
+# Remove stopwords
+stop_words = set(stopwords.words('english'))
+tokens = [word for word in tokens if word not in stop_words]
+
+# Stemming
+ps = PorterStemmer()
+stemmed = [ps.stem(word) for word in tokens]
+
+print("Processed Output:", stemmed)

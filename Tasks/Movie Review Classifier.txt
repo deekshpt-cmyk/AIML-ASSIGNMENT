@@ -1,0 +1,37 @@
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.linear_model import LogisticRegression
+
+# Dataset
+data = {
+    "text": [
+        "I love this product",
+        "This is amazing",
+        "Worst experience ever",
+        "I hate this",
+        "Very good service",
+        "Not satisfied",
+        "Excellent quality",
+        "Bad product",
+        "It is okay"
+    ],
+    "label": [
+        "positive", "positive", "negative", "negative",
+        "positive", "negative", "positive", "negative", "neutral"
+    ]
+}
+
+# Vectorization
+vectorizer = TfidfVectorizer()
+X = vectorizer.fit_transform(data["text"])
+y = data["label"]
+
+# Train model
+model = LogisticRegression()
+model.fit(X, y)
+
+# Test prediction
+test = ["This product is very good"]
+test_vec = vectorizer.transform(test)
+
+prediction = model.predict(test_vec)
+print("Predicted Sentiment:", prediction[0])

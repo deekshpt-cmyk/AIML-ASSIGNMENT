@@ -1,0 +1,17 @@
+import re
+
+sentences = [
+    "omg this movie is sooo good 😂",
+    "idk what u mean bro",
+    "gr8 work!!! keep it up 👍"
+]
+
+for s in sentences:
+    print("\nSentence:", s)
+
+    emojis = re.findall(r'[^\w\s,]', s)
+    print("Emojis/Symbols:", emojis)
+
+    words = s.split()
+    slang = [w for w in words if len(w) <= 3]
+    print("Possible slang:", slang)

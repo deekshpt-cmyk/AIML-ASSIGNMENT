@@ -1,0 +1,18 @@
+import numpy as np
+
+# Given data
+temps = [28, 32, 30, 37, 36, 38]
+
+# Convert to NumPy array
+arr = np.array(temps)
+
+# Max and Min
+print("Maximum Temperature:", np.max(arr))
+print("Minimum Temperature:", np.min(arr))
+
+# Average
+print("Average Temperature:", np.mean(arr))
+
+# Last 3 days
+print("Last 3 Days Temperature:", arr[-3:])
+

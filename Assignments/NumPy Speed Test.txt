@@ -1,0 +1,15 @@
+import time
+import numpy as np
+
+lst = list(range(1_000_000))
+
+start = time.time()
+lst_result = [x * 2 for x in lst]
+end = time.time()
+print("Python list time:", end - start)
+
+arr = np.array(lst)
+start = time.time()
+arr_result = arr * 2
+end = time.time()
+print("NumPy array time:", end - start)

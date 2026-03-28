@@ -1,0 +1,14 @@
+emails = [
+    "Win a free iPhone now",
+    "Meeting scheduled tomorrow",
+    "Congratulations! You won a prize",
+    "Project update attached"
+]
+
+spam_keywords = ["win", "free", "prize"]
+
+for email in emails:
+    if any(word in email.lower() for word in spam_keywords):
+        print(email, "-> Spam")
+    else:
+        print(email, "-> Not Spam")

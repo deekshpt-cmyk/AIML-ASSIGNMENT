@@ -1,0 +1,16 @@
+import pandas as pd
+
+data = {
+    "Name": ["Alice", "Bob", "alice", "Charlie", None],
+    "Marks": [85, 90, 85, None, 75]
+}
+
+df = pd.DataFrame(data)
+
+df["Marks"].fillna(df["Marks"].mean(), inplace=True)
+
+df.drop_duplicates(inplace=True)
+
+df["Name"] = df["Name"].str.lower()
+
+print(df)

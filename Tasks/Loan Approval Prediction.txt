@@ -1,0 +1,35 @@
+import pandas as pd
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import accuracy_score
+from sklearn.model_selection import train_test_split
+
+# Dataset
+data = {
+    "income": [30000, 50000, 70000, 40000, 60000],
+    "credit_score": [600, 700, 750, 650, 720],
+    "loan_amount": [10000, 20000, 30000, 15000, 25000],
+    "employment_years": [2, 5, 7, 3, 6],
+    "loan_approved": [0, 1, 1, 0, 1]
+}
+
+df = pd.DataFrame(data)
+
+X = df[["income", "credit_score", "loan_amount", "employment_years"]]
+y = df["loan_approved"]
+
+# Split
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2)
+
+# Train
+model = LogisticRegression()
+model.fit(X_train, y_train)
+
+# Accuracy
+preds = model.predict(X_test)
+print("Accuracy:", accuracy_score(y_test, preds))
+
+# Predict new customer
+new = [[55000, 710, 20000, 4]]
+result = model.predict(new)
+
+print("Loan Approved (1=Yes, 0=No):", result[0])

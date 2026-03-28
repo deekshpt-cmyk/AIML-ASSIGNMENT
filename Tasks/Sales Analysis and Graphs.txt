@@ -1,0 +1,29 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# Create dataset
+data = {
+    "month": ["Jan", "Feb", "Mar", "Apr", "May"],
+    "revenue": [20000, 25000, 30000, 28000, 35000],
+    "marketing": [5000, 7000, 8000, 6000, 9000],
+    "profit": [8000, 10000, 12000, 11000, 15000]
+}
+
+df = pd.DataFrame(data)
+
+# Line Plot (Revenue Trend)
+plt.plot(df["month"], df["revenue"])
+plt.title("Revenue Trend")
+plt.xlabel("Month")
+plt.ylabel("Revenue")
+plt.show()
+
+# Scatter Plot (Marketing vs Profit)
+plt.scatter(df["marketing"], df["profit"])
+plt.xlabel("Marketing Spend")
+plt.ylabel("Profit")
+plt.title("Marketing vs Profit")
+plt.show()
+
+# Correlation Matrix
+print("\nCorrelation Matrix:\n", df.corr(numeric_only=True))

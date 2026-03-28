@@ -1,0 +1,28 @@
+import pandas as pd
+from sklearn.preprocessing import MinMaxScaler
+
+# Create dataset
+data = {
+    "age": [25, 30, None, 35, 30],
+    "salary": [50000, None, 60000, 70000, 50000],
+    "city": ["hyderabad", "HYDERABAD", "Hyderabad", "delhi", "delhi"],
+    "experience": [2, 3, 4, 5, 3]
+}
+
+df = pd.DataFrame(data)
+
+# Remove duplicates
+df.drop_duplicates(inplace=True)
+
+# Handle missing values
+df["age"].fillna(df["age"].mean(), inplace=True)
+df["salary"].fillna(df["salary"].mean(), inplace=True)
+
+# Standardize city names
+df["city"] = df["city"].str.lower()
+
+# MinMax Scaling
+scaler = MinMaxScaler()
+df[["age", "salary"]] = scaler.fit_transform(df[["age", "salary"]])
+
+print("\nCleaned Dataset:\n", df)

@@ -1,0 +1,20 @@
+import matplotlib.pyplot as plt
+import numpy as np
+
+categories = ['A', 'B', 'C', 'D']
+values = [25, 40, 15, 20]
+
+plt.bar(categories, values)
+plt.title("Bar Chart Example")
+plt.xlabel("Category")
+plt.ylabel("Values")
+plt.show()
+
+plt.pie(values, labels=categories, autopct='%1.1f%%')
+plt.title("Pie Chart Example")
+plt.show()
+
+data = np.random.randn(1000)
+plt.hist(data, bins=20)
+plt.title("Histogram Example")
+plt.show()

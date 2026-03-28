@@ -1,0 +1,13 @@
+import string
+
+text = "This is an Example!!! of TEXT cleaning, isn't it great?"
+
+text = text.lower()
+
+text = text.translate(str.maketrans('', '', string.punctuation))
+
+stopwords = ["is", "an", "of", "it", "this"]
+words = text.split()
+cleaned = [word for word in words if word not in stopwords]
+
+print("Cleaned Text:", " ".join(cleaned))
