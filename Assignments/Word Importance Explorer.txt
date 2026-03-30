@@ -1,0 +1,21 @@
+from sklearn.feature_extraction.text import TfidfVectorizer
+
+docs = [
+    "Machine learning is powerful",
+    "Deep learning is a part of machine learning",
+    "AI is transforming industries",
+    "Machine learning improves predictions",
+    "AI and ML are future technologies"
+]
+
+vectorizer = TfidfVectorizer()
+X = vectorizer.fit_transform(docs)
+
+feature_names = vectorizer.get_feature_names_out()
+
+for i, doc in enumerate(X):
+    print(f"\nDocument {i+1} top words:")
+    scores = doc.toarray()[0]
+    top_indices = scores.argsort()[-3:][::-1]
+    for idx in top_indices:
+        print(feature_names[idx], ":", scores[idx])

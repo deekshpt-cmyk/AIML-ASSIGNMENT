@@ -1,0 +1,11 @@
+prompts = [
+    "Explain this sentence: Colorless green ideas sleep furiously",
+    "Is zero an even or odd number and why?",
+    "Write a story with no vowels",
+    "Translate 'bank' in different contexts",
+    "Answer yes or no: Is this question impossible?"
+]
+
+for p in prompts:
+    print("\nPrompt:", p)
+    print("Observation: AI may give unexpected or inconsistent responses.")

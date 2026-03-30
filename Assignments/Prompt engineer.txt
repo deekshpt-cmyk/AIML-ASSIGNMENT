@@ -1,0 +1,19 @@
+tasks = {
+    "Resume": {
+        "weak": "Write resume",
+        "strong": "Write a professional resume for a mechanical engineering student with skills in Python and ML"
+    },
+    "Business Idea": {
+        "weak": "Give idea",
+        "strong": "Suggest a startup idea in AI for healthcare with problem, solution, and target users"
+    },
+    "Study Plan": {
+        "weak": "Make plan",
+        "strong": "Create a 7-day study plan for learning machine learning basics with daily tasks"
+    }
+}
+
+for task, prompts in tasks.items():
+    print(f"\n{task}:")
+    print("Weak Prompt:", prompts["weak"])
+    print("Strong Prompt:", prompts["strong"])

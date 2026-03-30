@@ -1,0 +1,10 @@
+word_pairs = [
+    ("car", "vehicle"),
+    ("happy", "joyful"),
+    ("big", "large"),
+    ("smart", "intelligent"),
+    ("fast", "quick")
+]
+
+for w1, w2 in word_pairs:
+    print(f"{w1} - {w2}: Similar meaning")

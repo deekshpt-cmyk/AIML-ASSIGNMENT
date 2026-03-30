@@ -1,0 +1,26 @@
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.linear_model import LogisticRegression
+
+reviews = [
+    "Amazing movie",
+    "Worst film ever",
+    "Loved the acting",
+    "Terrible story",
+    "Great direction"
+]
+
+labels = ["positive", "negative", "positive", "negative", "positive"]
+
+vectorizer = TfidfVectorizer()
+X = vectorizer.fit_transform(reviews)
+
+model = LogisticRegression()
+model.fit(X, labels)
+
+test_reviews = ["The movie was fantastic", "I did not like the film"]
+
+test_vec = vectorizer.transform(test_reviews)
+predictions = model.predict(test_vec)
+
+for r, p in zip(test_reviews, predictions):
+    print(r, "->", p)
