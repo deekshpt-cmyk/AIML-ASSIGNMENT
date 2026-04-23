@@ -1,3 +1,17 @@
+Description:
+
+Used TF-IDF to identify important words in documents.
+
+
+Learning Outcomes:
+
+Learned TF-IDF concept
+
+Understood keyword extraction
+
+
+Code
+
 from sklearn.feature_extraction.text import TfidfVectorizer
 
 docs = [
@@ -19,3 +33,9 @@ for i, doc in enumerate(X):
     top_indices = scores.argsort()[-3:][::-1]
     for idx in top_indices:
         print(feature_names[idx], ":", scores[idx])
+
+
+
+Conclusion:
+TF-IDF helps find meaningful words in text data.
+

@@ -1,0 +1,119 @@
+Description
+
+This assignment extends a basic AI agent by adding new tools such as a weather checker and file reader. The agent takes a user goal as input, plans steps using a simple planner, and executes them using appropriate tools. The system demonstrates how AI agents can integrate multiple functionalities like searching, calculating, reading files, and fetching weather information to solve tasks intelligently.
+
+
+Code
+
+# agent_extended.py
+
+# Step 1: Define Tools
+
+def search_tool(query):
+    return f"Searching Google for: {query}"
+
+def calculator_tool(expression):
+    return eval(expression)
+
+def weather_tool(city):
+    # Dummy weather (since no real API used)
+    return f"Weather in {city}: 28°C, Sunny"
+
+def file_reader_tool(filename):
+    try:
+        with open(filename, 'r') as file:
+            return file.read()
+    except:
+        return "File not found"
+
+
+# Step 2: Memory
+memory = []
+
+
+# Step 3: Planner
+def planner(goal):
+    goal = goal.lower()
+
+    if "calculate" in goal:
+        return ["extract math", "calculate result"]
+
+    elif "search" in goal:
+        return ["search internet"]
+
+    elif "weather" in goal:
+        return ["get city", "check weather"]
+
+    elif "read file" in goal:
+        return ["get filename", "read file"]
+
+    else:
+        return ["think", "respond"]
+
+
+# Step 4: Execution
+def execute(plan, goal):
+    for step in plan:
+
+        if step == "search internet":
+            result = search_tool(goal)
+            memory.append(result)
+            print(result)
+
+        elif step == "calculate result":
+            expr = goal.replace("calculate", "")
+            result = calculator_tool(expr)
+            print("Result:", result)
+
+        elif step == "check weather":
+            words = goal.split()
+            city = words[-1]
+            result = weather_tool(city)
+            print(result)
+
+        elif step == "read file":
+            words = goal.split()
+            filename = words[-1]
+            result = file_reader_tool(filename)
+            print(result)
+
+        else:
+            print("Thinking...")
+
+
+# Step 5: Agent Runner
+def run_agent():
+    goal = input("Enter your goal: ")
+    plan = planner(goal)
+    print("Plan:", plan)
+    execute(plan, goal)
+
+
+run_agent()
+
+
+
+Example Input
+
+Check weather in Bangalore
+
+Output
+
+Plan: ['get city', 'check weather']
+Weather in Bangalore: 28°C, Sunny
+
+
+Learning Outcomes
+
+Understood how AI agents use planning + execution to solve tasks
+
+Learned to integrate multiple tools (search, calculator, weather, file handling)
+
+Gained knowledge of modular design in AI systems
+
+Explored how real-world assistants automate tasks using tool-based architecture
+
+
+Conclusion
+
+This assignment demonstrates how a smart AI agent can be enhanced by adding new capabilities. By integrating tools like weather checking and file reading, the agent becomes more practical and closer to real-world AI assistants. It highlights the importance of modular design, planning, and execution in building intelligent systems.

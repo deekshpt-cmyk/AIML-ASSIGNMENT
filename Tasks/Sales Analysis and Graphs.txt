@@ -1,3 +1,20 @@
+Description
+
+Sales data is analyzed and visualized using graphs like bar charts, pie charts, and line graphs.
+
+
+Learning Outcomes
+
+Learned data visualization techniques
+
+Understood trends and patterns
+
+Improved storytelling with data
+
+
+
+Code
+
 import pandas as pd
 import matplotlib.pyplot as plt
 
@@ -27,3 +44,10 @@ plt.show()
 
 # Correlation Matrix
 print("\nCorrelation Matrix:\n", df.corr(numeric_only=True))
+
+
+
+Conclusion
+
+Graphs make complex data easier to understand and help in decision-making.
+

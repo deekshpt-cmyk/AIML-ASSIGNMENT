@@ -1,3 +1,20 @@
+Description
+
+A classification model is developed to predict whether a loan should be approved based on applicant details.
+
+
+Learning Outcomes
+
+Learned binary classification
+
+Understood decision-making using ML
+
+Gained practical knowledge of financial prediction
+
+
+
+Code
+
 import pandas as pd
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score
@@ -33,3 +50,10 @@ new = [[55000, 710, 20000, 4]]
 result = model.predict(new)
 
 print("Loan Approved (1=Yes, 0=No):", result[0])
+
+
+Conclusion
+
+Loan prediction systems help automate decision-making and reduce human bias.
+
+

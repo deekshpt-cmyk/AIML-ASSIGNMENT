@@ -1,3 +1,21 @@
+Description
+
+Temperature data is processed using NumPy arrays to perform calculations like average, max, and min.
+
+
+
+Learning Outcomes
+
+Learned array operations in NumPy
+
+Understood numerical computations
+
+Improved performance using vectorization
+
+
+
+Code
+
 import numpy as np
 
 # Given data
@@ -15,4 +33,11 @@ print("Average Temperature:", np.mean(arr))
 
 # Last 3 days
 print("Last 3 Days Temperature:", arr[-3:])
+
+
+Conclusion
+
+NumPy enables fast and efficient numerical data processing.
+
+
 

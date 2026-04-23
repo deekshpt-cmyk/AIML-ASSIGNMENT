@@ -1,3 +1,19 @@
+Description:
+
+This assignment explores the limitations of AI systems by providing tricky or confusing prompts. The goal is to understand how AI models respond to ambiguous, misleading, or complex inputs.
+
+Learning Outcomes:
+
+Understood limitations of AI models
+
+Learned prompt sensitivity and behavior
+
+Explored how AI can be misled
+
+
+
+Code
+
 prompts = [
     "Explain this sentence: Colorless green ideas sleep furiously",
     "Is zero an even or odd number and why?",
@@ -9,3 +25,8 @@ prompts = [
 for p in prompts:
     print("\nPrompt:", p)
     print("Observation: AI may give unexpected or inconsistent responses.")
+
+
+Conclusion:
+This task highlighted that AI is powerful but not perfect and requires careful prompt design.
+

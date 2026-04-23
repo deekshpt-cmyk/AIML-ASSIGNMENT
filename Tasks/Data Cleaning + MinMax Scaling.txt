@@ -1,3 +1,21 @@
+Description
+
+This task involves cleaning missing or duplicate data and scaling numerical values between 0 and 1 using MinMaxScaler.
+
+
+
+Learning Outcomes
+
+Understood importance of clean data
+
+Learned normalization techniques
+
+Improved dataset quality for ML
+
+
+
+Code
+
 import pandas as pd
 from sklearn.preprocessing import MinMaxScaler
 
@@ -26,3 +44,9 @@ scaler = MinMaxScaler()
 df[["age", "salary"]] = scaler.fit_transform(df[["age", "salary"]])
 
 print("\nCleaned Dataset:\n", df)
+
+
+Conclusion
+
+Data cleaning and scaling ensure better accuracy and performance in machine learning models.
+

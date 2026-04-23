@@ -1,9 +1,30 @@
+Description
+
+This assignment focuses on analyzing messy text data including slang, emojis, and typos, and identifying preprocessing steps.
+
+
+Learning Outcomes
+
+Understand challenges in text data
+
+Learn preprocessing needs
+
+Identify noise in text
+
+Improve NLP understanding
+
+Develop data cleaning strategies
+
+
+
+Code
+
 import re
 
 sentences = [
-    "omg this movie is sooo good 😂",
+    "omg this movie is sooo good",
     "idk what u mean bro",
-    "gr8 work!!! keep it up 👍"
+    "gr8 work!!! keep it up"
 ]
 
 for s in sentences:
@@ -15,3 +36,10 @@ for s in sentences:
     words = s.split()
     slang = [w for w in words if len(w) <= 3]
     print("Possible slang:", slang)
+
+
+Conclusion
+
+The assignment highlighted the importance of preprocessing in handling unstructured text data for machine learning.
+
+

@@ -1,3 +1,23 @@
+Description
+
+This program cleans a dataset by handling missing values, removing duplicates, and standardizing text.
+
+
+Learning Outcomes
+
+Understand importance of data cleaning
+
+Learn preprocessing techniques
+
+Handle missing and duplicate data
+
+Improve data quality
+
+Prepare data for ML models
+
+
+Code
+
 import pandas as pd
 
 data = {
@@ -14,3 +34,10 @@ df.drop_duplicates(inplace=True)
 df["Name"] = df["Name"].str.lower()
 
 print(df)
+
+
+Conclusion
+
+The assignment emphasized the importance of clean data and improved skills in preprocessing and data preparation.
+
+

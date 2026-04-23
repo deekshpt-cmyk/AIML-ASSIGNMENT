@@ -1,3 +1,20 @@
+Description
+
+This task focuses on cleaning and preparing raw text data for NLP tasks. The program converts text to lowercase, removes punctuation, eliminates stopwords, and outputs cleaned text for further processing.
+
+
+Learning Outcomes
+
+Understood importance of text cleaning in NLP
+
+Learned preprocessing steps like tokenization and stopword removal
+
+Gained knowledge of preparing text for ML models
+
+
+
+Code
+
 import string
 from nltk.corpus import stopwords
 from nltk.stem import PorterStemmer
@@ -28,3 +45,9 @@ ps = PorterStemmer()
 stemmed = [ps.stem(word) for word in tokens]
 
 print("Processed Output:", stemmed)
+
+
+Conclusion
+
+Text preprocessing improves data quality and helps NLP models perform better by removing noise and irrelevant information.
+

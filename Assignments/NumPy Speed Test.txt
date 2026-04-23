@@ -1,3 +1,23 @@
+Description
+
+This program compares the execution time of Python lists and NumPy arrays by performing operations on 1 million elements.
+
+
+Learning Outcomes
+
+Understand performance difference between list and NumPy
+
+Learn time measurement in Python
+
+Explore efficient data processing
+
+Understand vectorized operations
+
+Improve performance analysis skills
+
+
+Code
+
 import time
 import numpy as np
 
@@ -13,3 +33,10 @@ start = time.time()
 arr_result = arr * 2
 end = time.time()
 print("NumPy array time:", end - start)
+
+
+Conclusion
+
+The assignment demonstrated that NumPy arrays perform operations faster than Python lists due to optimized computation, improving understanding of efficient coding practices.
+
+

@@ -1,3 +1,23 @@
+Description
+
+This program loads a dataset, displays initial rows, identifies maximum values, and checks for missing data.
+
+
+Learning Outcomes
+
+Learn dataset handling using pandas
+
+Explore data inspection techniques
+
+Identify missing values
+
+Understand basic data analysis
+
+Improve data interpretation skills
+
+
+Code
+
 import pandas as pd
 
 data = pd.read_csv("dataset.csv")
@@ -9,3 +29,10 @@ print(data.max())
 
 print("\nMissing values:")
 print(data.isnull().sum())
+
+
+Conclusion
+
+The assignment provided practical experience in exploring datasets and identifying important data characteristics for further analysis.
+
+

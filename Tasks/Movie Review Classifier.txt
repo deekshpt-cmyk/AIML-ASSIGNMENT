@@ -1,3 +1,21 @@
+Description
+
+A sentiment analysis system classifies movie reviews as positive or negative using text processing techniques.
+
+
+
+Learning Outcomes
+
+Learned sentiment analysis basics
+
+Understood text classification
+
+Applied NLP in real-world scenario
+
+
+
+Code
+
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 
@@ -35,3 +53,10 @@ test_vec = vectorizer.transform(test)
 
 prediction = model.predict(test_vec)
 print("Predicted Sentiment:", prediction[0])
+
+
+Conclusion
+
+Sentiment analysis helps understand user opinions and feedback automatically.
+
+

@@ -1,3 +1,17 @@
+Description:
+
+Created and compared weak vs strong prompts for different use cases.
+
+Learning Outcomes:
+
+Learned prompt design
+
+Understood AI response control
+
+
+
+Code
+
 tasks = {
     "Resume": {
         "weak": "Write resume",
@@ -17,3 +31,8 @@ for task, prompts in tasks.items():
     print(f"\n{task}:")
     print("Weak Prompt:", prompts["weak"])
     print("Strong Prompt:", prompts["strong"])
+
+
+Conclusion:
+Good prompts improve AI output quality.
+

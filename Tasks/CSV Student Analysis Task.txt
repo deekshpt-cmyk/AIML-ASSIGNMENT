@@ -1,3 +1,21 @@
+Description
+
+A dataset of students is loaded using pandas, and operations like viewing data, finding averages, and analyzing performance are performed.
+
+
+
+Learning Outcomes
+
+Learned how to read CSV files using pandas
+
+Understood basic data analysis techniques
+
+Gained skills in handling structured data
+
+
+
+Code
+
 import pandas as pd
 
 # Load CSV
@@ -26,3 +44,9 @@ high_scorers = df[
 ]
 
 print("\nStudents scoring above 75 in all subjects:\n", high_scorers)
+
+
+Conclusion
+
+CSV analysis helps extract meaningful insights from structured datasets efficiently.
+

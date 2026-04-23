@@ -1,3 +1,23 @@
+Description
+
+This program prints numbers from 1 to 50 with conditions for multiples of 3, 5, and both, along with counting occurrences.
+
+
+Learning Outcomes
+
+Understand loops and iteration
+
+Apply modulo operation
+
+Implement multiple conditions
+
+Learn function usage
+
+Improve logical reasoning
+
+
+Code
+
 def fizzbuzz():
     fizz = buzz = fizzbuzz = 0
 
@@ -20,3 +40,10 @@ def fizzbuzz():
     print("FizzBuzz:", fizzbuzz)
 
 fizzbuzz()
+
+
+Conclusion
+
+The assignment strengthened problem-solving skills and demonstrated how logical conditions can be applied efficiently in programming.
+
+

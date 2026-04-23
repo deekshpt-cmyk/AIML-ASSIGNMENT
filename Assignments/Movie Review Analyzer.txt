@@ -1,3 +1,17 @@
+Description:
+
+Built a sentiment analysis model to classify reviews as positive or negative.
+
+Learning Outcomes:
+
+Learned sentiment classification
+
+Understood NLP basics
+
+
+
+Code
+
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 
@@ -24,3 +38,8 @@ predictions = model.predict(test_vec)
 
 for r, p in zip(test_reviews, predictions):
     print(r, "->", p)
+
+
+Conclusion:
+Text classification is widely used in real-world applications.
+

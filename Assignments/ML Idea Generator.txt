@@ -1,3 +1,23 @@
+Description
+
+This assignment demonstrates a simple machine learning idea using input-output mapping and prediction concepts.
+
+
+Learning Outcomes
+
+Understand ML problem structure
+
+Learn input-output relationships
+
+Explore prediction concepts
+
+Improve analytical thinking
+
+Connect ML ideas to real problems
+
+
+Code
+
 from sklearn.linear_model import LinearRegression
 import numpy as np
 
@@ -10,3 +30,11 @@ model.fit(X, y)
 prediction = model.predict([[6]])
 
 print("Predicted Marks:", prediction[0])
+
+
+
+Conclusion
+
+The assignment helped in understanding how machine learning models take inputs and generate predictions in real-world scenarios.
+
+

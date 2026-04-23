@@ -1,3 +1,24 @@
+Description
+
+This assignment involves creating different graphs such as bar charts, pie charts, and histograms to visualize data and interpret trends.
+
+
+Learning Outcomes
+
+Understand data visualization concepts
+
+Learn to create different types of graphs
+
+Analyze patterns and distributions
+
+Improve data storytelling skills
+
+Enhance presentation of data insights
+
+
+
+Code
+
 import matplotlib.pyplot as plt
 import numpy as np
 
@@ -18,3 +39,12 @@ data = np.random.randn(1000)
 plt.hist(data, bins=20)
 plt.title("Histogram Example")
 plt.show()
+
+
+
+Conclusion
+
+The assignment highlighted the importance of visualization in understanding data and effectively communicating insights.
+
+
+

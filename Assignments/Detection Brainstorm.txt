@@ -1,0 +1,43 @@
+Description
+
+Identify real-world applications of object detection and design a simple solution.
+
+
+Learning Outcomes
+
+Understand object detection use cases
+
+Learn real-world applications
+
+Develop solution design skills
+
+Improve analytical thinking
+
+Connect theory to practical usage
+
+
+Skills Used
+
+Intelligent Machines
+
+Machine learning
+
+
+Code (Concept Demonstration)
+
+applications = [
+    "Face recognition for security",
+    "Object detection in self-driving cars",
+    "Medical image analysis",
+    "Surveillance systems",
+    "Attendance system using face detection"
+]
+
+print("Object Detection Applications:\n")
+
+for i, app in enumerate(applications, 1):
+    print(f"{i}. {app}")
+
+print("\nSelected Solution:")
+print("Face Recognition Attendance System using camera input")
+

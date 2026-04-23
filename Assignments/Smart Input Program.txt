@@ -1,3 +1,23 @@
+Description
+
+This program takes user input such as name, age, and hobby, and categorizes the user into different age groups using conditional statements.
+
+
+Learning Outcomes
+
+Learn input handling in Python
+
+Practice type conversion
+
+Apply conditional logic
+
+Understand categorization
+
+Improve user interaction design
+
+
+Code
+
 name = input("Enter your name: ")
 age = int(input("Enter your age: "))
 hobby = input("Enter your hobby: ")
@@ -11,5 +31,12 @@ elif age < 60:
 else:
     category = "Senior"
 
-print(f"\nHello {name}! 👋")
-print(f"You are an {category} who enjoys {hobby}. That's awesome! 🌟")
+print(f"\nHello {name}!")
+print(f"You are an {category} who enjoys {hobby}. That's awesome!")
+
+
+Conclusion
+
+The program demonstrates how user data can be processed and categorized effectively, enhancing basic programming and interaction skills.
+
+

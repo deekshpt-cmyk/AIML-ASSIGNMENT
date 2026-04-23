@@ -1,3 +1,23 @@
+ Description
+
+This assignment explains how the KNN algorithm works using similarity-based recommendations, similar to systems like Netflix.
+
+
+Learning Outcomes
+
+Understand KNN algorithm
+
+Learn similarity-based prediction
+
+Explore recommendation systems
+
+Apply distance-based logic
+
+Connect ML concepts to real-life use
+
+
+Code
+
 import numpy as np
 from sklearn.neighbors import NearestNeighbors
 
@@ -14,3 +34,10 @@ model.fit(data)
 distances, indices = model.kneighbors([data[0]])
 
 print("Similar users:", indices)
+
+
+Conclusion
+
+The assignment provided a clear understanding of how similarity-based models like KNN are used in recommendation systems.
+
+

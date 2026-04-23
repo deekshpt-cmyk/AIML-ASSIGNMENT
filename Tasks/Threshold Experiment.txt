@@ -1,3 +1,21 @@
+Description
+
+This task explores threshold-based decision-making by setting limits to classify outputs (e.g., pass/fail, spam/not spam).
+
+
+
+Learning Outcomes
+
+Understood concept of thresholds in ML
+
+Learned classification tuning
+
+Explored decision boundaries
+
+
+
+Code
+
 from sklearn.datasets import load_breast_cancer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, precision_score, recall_score
@@ -28,7 +46,9 @@ for t in thresholds:
 
     print(f"{t}       | {acc:.2f}     | {prec:.2f}      | {rec:.2f}")
 
-👉 Answer for viva:
 
-> Best threshold for cancer detection = 0.3
-👉 Because high recall is important (don’t miss patients)
+Conclusion
+
+Thresholds play a key role in controlling model predictions and improving accuracy.
+
+

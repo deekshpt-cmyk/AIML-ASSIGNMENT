@@ -1,3 +1,24 @@
+ Description
+
+This program cleans text by converting to lowercase, removing punctuation, and eliminating stopwords.
+
+
+Learning Outcomes
+
+Learn text preprocessing techniques
+
+Understand importance of clean text
+
+Apply stopword removal
+
+Improve NLP workflow knowledge
+
+Prepare data for ML models
+
+
+
+Code
+
 import string
 
 text = "This is an Example!!! of TEXT cleaning, isn't it great?"
@@ -11,3 +32,10 @@ words = text.split()
 cleaned = [word for word in words if word not in stopwords]
 
 print("Cleaned Text:", " ".join(cleaned))
+
+
+Conclusion
+
+The assignment demonstrated how text can be cleaned and prepared for analysis in NLP tasks.
+
+

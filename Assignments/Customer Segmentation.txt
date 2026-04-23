@@ -1,3 +1,24 @@
+Description
+
+This program uses K-Means clustering to group customers based on income and spending behavior.
+
+
+Learning Outcomes
+
+Understand clustering techniques
+
+Learn unsupervised learning
+
+Analyze customer behavior
+
+Group similar data points
+
+Apply ML in business scenarios
+
+
+
+Code
+
 import pandas as pd
 import matplotlib.pyplot as plt
 from sklearn.cluster import KMeans
@@ -17,3 +38,10 @@ plt.xlabel("Income")
 plt.ylabel("Spending Score")
 plt.title("Customer Segmentation")
 plt.show()
+
+
+Conclusion
+
+The assignment demonstrated how clustering helps in identifying patterns and segmenting customers for better decision-making.
+
+
